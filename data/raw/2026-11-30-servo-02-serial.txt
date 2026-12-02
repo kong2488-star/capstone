@@ -1,0 +1,11 @@
+WRITE SUCCESS
+Frequency: 50
+Pulse: 1450
+Duty: 4751
+ESP32 ALIVE | Uptime: 33 sec
+ESP32 ALIVE | Uptime: 34 sec
+ESP32 ALIVE | Uptime: 35 sec
+WRITE SUCCESS
+Frequency: 50
+Pulse: 1550
+Duty: 5079
