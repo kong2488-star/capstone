@@ -1,0 +1,1011 @@
+[2026-12-04 11:27 KST: 대화에 게시된 시리얼 출력 발췌]
+□□□□V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3187
+LDR MOTOR    : 3002
+LDR OPPOSITE : 3392
+Azimuth Error   : -390
+Elevation Error : 908
+
+------------------------------
+Time: 2020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.867 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3194
+LDR MOTOR    : 3007
+LDR OPPOSITE : 3398
+Azimuth Error   : -391
+Elevation Error : 901
+
+------------------------------
+Time: 2520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.866 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.019 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3195
+LDR MOTOR    : 3009
+LDR OPPOSITE : 3399
+Azimuth Error   : -390
+Elevation Error : 900
+
+------------------------------
+Time: 3020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.866 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3196
+LDR MOTOR    : 3012
+LDR OPPOSITE : 3396
+Azimuth Error   : -384
+Elevation Error : 899
+
+------------------------------
+Time: 3520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.865 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: -0.0000 A | P: -0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3187
+LDR MOTOR    : 3010
+LDR OPPOSITE : 3389
+Azimuth Error   : -379
+Elevation Error : 908
+
+------------------------------
+Time: 4020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.867 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 3468
+LDR BOTTOM   : 3194
+LDR MOTOR    : 2999
+LDR OPPOSITE : 3397
+Azimuth Error   : -398
+Elevation Error : 274
+
+------------------------------
+Time: 4520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.867 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.019 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: -0.0000 A | P: -0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3194
+LDR MOTOR    : 3003
+LDR OPPOSITE : 3394
+Azimuth Error   : -391
+Elevation Error : 901
+
+------------------------------
+Time: 5020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.866 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3199
+LDR MOTOR    : 3014
+LDR OPPOSITE : 3396
+Azimuth Error   : -382
+Elevation Error : 896
+
+------------------------------
+Time: 5520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.866 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3185
+LDR MOTOR    : 3010
+LDR OPPOSITE : 3392
+Azimuth Error   : -382
+Elevation Error : 910
+
+------------------------------
+Time: 6020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.866 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.019 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: -0.0000 A | P: -0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3197
+LDR MOTOR    : 3010
+LDR OPPOSITE : 3374
+Azimuth Error   : -364
+Elevation Error : 898
+
+------------------------------
+Time: 6520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.867 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: -0.0000 A | P: -0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3201
+LDR MOTOR    : 3007
+LDR OPPOSITE : 3401
+Azimuth Error   : -394
+Elevation Error : 894
+
+------------------------------
+Time: 7020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.867 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3194
+LDR MOTOR    : 3009
+LDR OPPOSITE : 3399
+Azimuth Error   : -390
+Elevation Error : 901
+
+------------------------------
+Time: 7520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.869 V | I: 0.0021 A | P: 0.0039 W
+DC OUTPUT  | V: 0.016 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3200
+LDR MOTOR    : 3006
+LDR OPPOSITE : 3370
+Azimuth Error   : -364
+Elevation Error : 895
+
+------------------------------
+Time: 8020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.867 V | I: 0.0021 A | P: 0.0039 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3197
+LDR MOTOR    : 3010
+LDR OPPOSITE : 3398
+Azimuth Error   : -388
+Elevation Error : 898
+
+------------------------------
+Time: 8520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.867 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3199
+LDR MOTOR    : 3008
+LDR OPPOSITE : 3401
+Azimuth Error   : -393
+Elevation Error : 896
+
+------------------------------
+Time: 9020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.867 V | I: 0.0020 A | P: 0.0038 W
+DC OUTPUT  | V: 0.018 V | I: 0.0020 A | P: 0.0000 W
+SERVO      | V: 0.000 V | I: 0.0000 A | P: 0.0000 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3200
+LDR MOTOR    : 3008
+LDR OPPOSITE : 3397
+Azimuth Error   : -389
+Elevation Error : 895
+
+[2026-12-04 11:31 KST: 대화에 게시된 시리얼 출력 발췌]
+------------------------------
+Time: 234020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.940 V | I: 0.0021 A | P: 0.0040 W
+DC OUTPUT  | V: 0.019 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.525 V | I: 0.8192 A | P: 3.7068 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2992
+LDR OPPOSITE : 3406
+Azimuth Error   : -414
+Elevation Error : 0
+
+------------------------------
+Time: 234520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.940 V | I: 0.0021 A | P: 0.0040 W
+DC OUTPUT  | V: 0.018 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.535 V | I: 0.8192 A | P: 3.7150 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2997
+LDR OPPOSITE : 3408
+Azimuth Error   : -411
+Elevation Error : 0
+
+------------------------------
+Time: 235020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.940 V | I: 0.0021 A | P: 0.0040 W
+DC OUTPUT  | V: 0.019 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.534 V | I: 0.8192 A | P: 3.7139 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2998
+LDR OPPOSITE : 3403
+Azimuth Error   : -405
+Elevation Error : 0
+
+------------------------------
+Time: 235520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.019 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.548 V | I: 0.8192 A | P: 3.7252 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2993
+LDR OPPOSITE : 3409
+Azimuth Error   : -416
+Elevation Error : 0
+
+------------------------------
+Time: 236020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.940 V | I: 0.0021 A | P: 0.0040 W
+DC OUTPUT  | V: 0.019 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.505 V | I: 0.8192 A | P: 3.6904 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2995
+LDR OPPOSITE : 3408
+Azimuth Error   : -413
+Elevation Error : 0
+
+------------------------------
+Time: 236520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0040 W
+DC OUTPUT  | V: 0.019 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.526 V | I: 0.8192 A | P: 3.7078 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2999
+LDR OPPOSITE : 3409
+Azimuth Error   : -410
+Elevation Error : 0
+
+------------------------------
+Time: 237020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0020 A | P: 0.0040 W
+DC OUTPUT  | V: 0.020 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.517 V | I: 0.8192 A | P: 3.7006 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2999
+LDR OPPOSITE : 3408
+Azimuth Error   : -409
+Elevation Error : 0
+
+------------------------------
+Time: 237520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0020 A | P: 0.0040 W
+DC OUTPUT  | V: 0.020 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.548 V | I: 0.8192 A | P: 3.7252 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2992
+LDR OPPOSITE : 3397
+Azimuth Error   : -405
+Elevation Error : 0
+
+------------------------------
+Time: 238020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0040 W
+DC OUTPUT  | V: 0.018 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.595 V | I: 0.8192 A | P: 3.7641 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2998
+LDR OPPOSITE : 3369
+Azimuth Error   : -371
+Elevation Error : 0
+
+------------------------------
+Time: 238520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.938 V | I: 0.0020 A | P: 0.0040 W
+DC OUTPUT  | V: 0.018 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.546 V | I: 0.8192 A | P: 3.7242 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2998
+LDR OPPOSITE : 3323
+Azimuth Error   : -325
+Elevation Error : 0
+
+------------------------------
+Time: 239020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.938 V | I: 0.0020 A | P: 0.0040 W
+DC OUTPUT  | V: 0.018 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.550 V | I: 0.8192 A | P: 3.7272 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2995
+LDR OPPOSITE : 3376
+Azimuth Error   : -381
+Elevation Error : 0
+
+------------------------------
+Time: 239520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.982 V | I: 0.0020 A | P: 0.0041 W
+DC OUTPUT  | V: 0.070 V | I: 0.0066 A | P: 0.0005 W
+SERVO      | V: 4.601 V | I: 0.8192 A | P: 3.7692 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 4095
+LDR MOTOR    : 2994
+LDR OPPOSITE : 3409
+Azimuth Error   : -415
+Elevation Error : 0
+
+[2026-12-04 11:36 KST: 대화에 게시된 시리얼 출력 발췌]
+------------------------------
+Time: 499020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0022 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.602 V | I: 0.8192 A | P: 3.7703 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3237
+LDR MOTOR    : 2995
+LDR OPPOSITE : 3433
+Azimuth Error   : -438
+Elevation Error : 858
+
+------------------------------
+Time: 499520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0022 A | P: 0.0042 W
+DC OUTPUT  | V: 0.018 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.601 V | I: 0.8192 A | P: 3.7692 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3236
+LDR MOTOR    : 2993
+LDR OPPOSITE : 3434
+Azimuth Error   : -441
+Elevation Error : 859
+
+------------------------------
+Time: 500020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.602 V | I: 0.8192 A | P: 3.7703 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3233
+LDR MOTOR    : 2995
+LDR OPPOSITE : 3433
+Azimuth Error   : -438
+Elevation Error : 862
+
+------------------------------
+Time: 500520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.602 V | I: 0.8192 A | P: 3.7703 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3233
+LDR MOTOR    : 2999
+LDR OPPOSITE : 3434
+Azimuth Error   : -435
+Elevation Error : 862
+
+------------------------------
+Time: 501020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.602 V | I: 0.8192 A | P: 3.7703 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3231
+LDR MOTOR    : 2997
+LDR OPPOSITE : 3431
+Azimuth Error   : -434
+Elevation Error : 864
+
+------------------------------
+Time: 501520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.601 V | I: 0.8192 A | P: 3.7692 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3235
+LDR MOTOR    : 2997
+LDR OPPOSITE : 3429
+Azimuth Error   : -432
+Elevation Error : 860
+
+------------------------------
+Time: 502020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.601 V | I: 0.8192 A | P: 3.7692 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3234
+LDR MOTOR    : 2998
+LDR OPPOSITE : 3430
+Azimuth Error   : -432
+Elevation Error : 861
+
+------------------------------
+Time: 502520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.601 V | I: 0.8192 A | P: 3.7692 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3234
+LDR MOTOR    : 2996
+LDR OPPOSITE : 3431
+Azimuth Error   : -435
+Elevation Error : 861
+
+------------------------------
+Time: 503020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.599 V | I: 0.8192 A | P: 3.7672 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3216
+LDR MOTOR    : 2979
+LDR OPPOSITE : 3409
+Azimuth Error   : -430
+Elevation Error : 879
+
+------------------------------
+Time: 503520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.934 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.599 V | I: 0.8192 A | P: 3.7672 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3227
+LDR MOTOR    : 2994
+LDR OPPOSITE : 3426
+Azimuth Error   : -432
+Elevation Error : 868
+
+------------------------------
+Time: 504020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.599 V | I: 0.8192 A | P: 3.7672 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3231
+LDR MOTOR    : 2998
+LDR OPPOSITE : 3427
+Azimuth Error   : -429
+Elevation Error : 864
+
+------------------------------
+Time: 504520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.600 V | I: 0.8192 A | P: 3.7682 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3233
+LDR MOTOR    : 3003
+LDR OPPOSITE : 3433
+Azimuth Error   : -430
+Elevation Error : 862
+
+------------------------------
+Time: 505020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.933 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.601 V | I: 0.8192 A | P: 3.7692 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3233
+LDR MOTOR    : 2993
+LDR OPPOSITE : 3426
+Azimuth Error   : -433
+Elevation Error : 862
+
+[2026-12-04 11:37 KST: 대화에 게시된 시리얼 출력 발췌]
+------------------------------
+Time: 559020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.938 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.960 V | I: 0.8192 A | P: 4.0631 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3232
+LDR MOTOR    : 2992
+LDR OPPOSITE : 3430
+Azimuth Error   : -438
+Elevation Error : 863
+
+------------------------------
+Time: 559520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.938 V | I: 0.0022 A | P: 0.0042 W
+DC OUTPUT  | V: 0.020 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.960 V | I: 0.8192 A | P: 4.0631 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3235
+LDR MOTOR    : 2999
+LDR OPPOSITE : 3433
+Azimuth Error   : -434
+Elevation Error : 860
+
+------------------------------
+Time: 560020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.938 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.960 V | I: 0.8192 A | P: 4.0631 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3231
+LDR MOTOR    : 2998
+LDR OPPOSITE : 3435
+Azimuth Error   : -437
+Elevation Error : 864
+
+------------------------------
+Time: 560520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.960 V | I: 0.8192 A | P: 4.0631 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3227
+LDR MOTOR    : 2995
+LDR OPPOSITE : 3437
+Azimuth Error   : -442
+Elevation Error : 868
+
+------------------------------
+Time: 561020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.940 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.961 V | I: 0.8192 A | P: 4.0641 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3238
+LDR MOTOR    : 3004
+LDR OPPOSITE : 3439
+Azimuth Error   : -435
+Elevation Error : 857
+
+------------------------------
+Time: 561520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.960 V | I: 0.8192 A | P: 4.0631 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3231
+LDR MOTOR    : 2997
+LDR OPPOSITE : 3435
+Azimuth Error   : -438
+Elevation Error : 864
+
+------------------------------
+Time: 562020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0022 A | P: 0.0042 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.960 V | I: 0.8192 A | P: 4.0631 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3235
+LDR MOTOR    : 3006
+LDR OPPOSITE : 3436
+Azimuth Error   : -430
+Elevation Error : 860
+
+------------------------------
+Time: 562520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0021 A | P: 0.0000 W
+SERVO      | V: 4.960 V | I: 0.8192 A | P: 4.0631 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3230
+LDR MOTOR    : 2992
+LDR OPPOSITE : 3433
+Azimuth Error   : -441
+Elevation Error : 865
+
+------------------------------
+Time: 563020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.961 V | I: 0.8192 A | P: 4.0641 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3235
+LDR MOTOR    : 2997
+LDR OPPOSITE : 3431
+Azimuth Error   : -434
+Elevation Error : 860
+
+------------------------------
+Time: 563520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.940 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.961 V | I: 0.8192 A | P: 4.0641 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3235
+LDR MOTOR    : 3001
+LDR OPPOSITE : 3431
+Azimuth Error   : -430
+Elevation Error : 860
+
+------------------------------
+Time: 564020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.961 V | I: 0.8192 A | P: 4.0641 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3235
+LDR MOTOR    : 3002
+LDR OPPOSITE : 3431
+Azimuth Error   : -429
+Elevation Error : 860
+
+------------------------------
+Time: 564520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.961 V | I: 0.8192 A | P: 4.0641 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3234
+LDR MOTOR    : 2993
+LDR OPPOSITE : 3431
+Azimuth Error   : -438
+Elevation Error : 861
+
+------------------------------
+Time: 565020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 4.961 V | I: 0.8192 A | P: 4.0641 W | RANGE WARNING
+LDR TOP      : 4095
+LDR BOTTOM   : 3233
+LDR MOTOR    : 2997
+LDR OPPOSITE : 3431
+Azimuth Error   : -434
+Elevation Error : 862
+
+------------------------------
+Time: 565520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 3.580 V | I: 0.5479 A | P: 1.9615 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3229
+LDR MOTOR    : 3001
+LDR OPPOSITE : 3431
+Azimuth Error   : -430
+Elevation Error : 866
+
+------------------------------
+Time: 566020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.938 V | I: 0.0022 A | P: 0.0042 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 3.576 V | I: 0.5414 A | P: 1.9363 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3235
+LDR MOTOR    : 2999
+LDR OPPOSITE : 3440
+Azimuth Error   : -441
+Elevation Error : 860
+
+------------------------------
+Time: 566520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 3.576 V | I: 0.5407 A | P: 1.9336 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3231
+LDR MOTOR    : 2995
+LDR OPPOSITE : 3435
+Azimuth Error   : -440
+Elevation Error : 864
+
+------------------------------
+Time: 567020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 3.576 V | I: 0.5402 A | P: 1.9318 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3233
+LDR MOTOR    : 2997
+LDR OPPOSITE : 3430
+Azimuth Error   : -433
+Elevation Error : 862
+
+------------------------------
+Time: 567520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0042 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 3.577 V | I: 0.5400 A | P: 1.9320 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3233
+LDR MOTOR    : 3002
+LDR OPPOSITE : 3434
+Azimuth Error   : -432
+Elevation Error : 862
+
+------------------------------
+Time: 568020 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.019 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 3.577 V | I: 0.5402 A | P: 1.9326 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3239
+LDR MOTOR    : 2998
+LDR OPPOSITE : 3428
+Azimuth Error   : -430
+Elevation Error : 856
+
+------------------------------
+Time: 568520 ms
+PWM Duty: 38.0 %
+PV INPUT   | V: 1.939 V | I: 0.0021 A | P: 0.0041 W
+DC OUTPUT  | V: 0.020 V | I: 0.0022 A | P: 0.0000 W
+SERVO      | V: 3.579 V | I: 0.5399 A | P: 1.9321 W
+LDR TOP      : 4095
+LDR BOTTOM   : 3235
+LDR MOTOR    : 3002
+LDR OPPOSITE : 3433
+Azimuth Error   : -431
+Elevation Error : 860
+
+[2026-12-04 11:41 KST: 대화에 게시된 시리얼 출력 발췌]
+-------------------------
+Time: 59500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2941 | OPPOSITE: 2687
+AZ Error: 254 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.616 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 60000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2943 | OPPOSITE: 2687
+AZ Error: 256 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.619 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 60500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2941 | OPPOSITE: 2655
+AZ Error: 286 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.619 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 61000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2942 | OPPOSITE: 2653
+AZ Error: 289 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.616 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 61500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4071
+MOTOR: 2943 | OPPOSITE: 2647
+AZ Error: 296 | Pulse: 1525 us
+EL Error: 24 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.615 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 62000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2943 | OPPOSITE: 2643
+AZ Error: 300 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.619 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 62500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2953 | OPPOSITE: 2659
+AZ Error: 294 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.616 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 63000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2943 | OPPOSITE: 2654
+AZ Error: 289 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.615 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 63500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2939 | OPPOSITE: 2665
+AZ Error: 274 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.619 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 64000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2942 | OPPOSITE: 2658
+AZ Error: 284 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.619 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 64500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2941 | OPPOSITE: 2657
+AZ Error: 284 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.620 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 65000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2939 | OPPOSITE: 2657
+AZ Error: 282 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.620 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 65500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2935 | OPPOSITE: 2655
+AZ Error: 280 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.622 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 66000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2941 | OPPOSITE: 2661
+AZ Error: 280 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.622 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 66500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2946 | OPPOSITE: 2662
+AZ Error: 284 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.621 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 67000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2879 | OPPOSITE: 2651
+AZ Error: 228 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.624 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 67500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2954 | OPPOSITE: 2650
+AZ Error: 304 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.622 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 68000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 3003 | OPPOSITE: 2655
+AZ Error: 348 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.622 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 68500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 3005 | OPPOSITE: 2642
+AZ Error: 363 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.621 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 69000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 3005 | OPPOSITE: 2650
+AZ Error: 355 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.622 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 69500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 3008 | OPPOSITE: 2640
+AZ Error: 368 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.621 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 70000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 3003 | OPPOSITE: 2643
+AZ Error: 360 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.622 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 70500 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 3002 | OPPOSITE: 2640
+AZ Error: 362 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.621 V | 0.8192 A | RANGE WARNING | POWER INVALID
+-------------------------
+Time: 71000 ms | Tracking: ON
+TOP: 4095 | BOTTOM: 4095
+MOTOR: 2999 | OPPOSITE: 2640
+AZ Error: 359 | Pulse: 1525 us
+EL Error: 0 | Pulse: 1500 us
+EL LDR SATURATED
+SERVO: 4.621 V | 0.8192 A | RANGE WARNING | POWER INVALID
+
+[2026-12-04 12:25 KST: 대화에 게시된 시리얼 출력 발췌]
+-------------------------
+Pulse: 1475 us
+Duty: 4833
+GPIO18 WRITE: SUCCESS
+GPIO19 WRITE: SUCCESS
+GPIO18 Frequency: 50 Hz
+GPIO19 Frequency: 50 Hz
+Expected Average: 0.2434 V
+-------------------------
+Pulse: 1500 us
+Duty: 4915
+GPIO18 WRITE: SUCCESS
+GPIO19 WRITE: SUCCESS
+GPIO18 Frequency: 50 Hz
+GPIO19 Frequency: 50 Hz
+Expected Average: 0.2475 V
+-------------------------
+Pulse: 1525 us
+Duty: 4997
+GPIO18 WRITE: SUCCESS
+GPIO19 WRITE: SUCCESS
+GPIO18 Frequency: 50 Hz
+GPIO19 Frequency: 50 Hz
+Expected Average: 0.2516 V
